@@ -1,0 +1,211 @@
+[
+  {
+    "scene_id": 1,
+    "api_endpoint": "v1/videos/text2video",
+    "config": {
+      "model_version": "kling-v3.0",
+      "mode": "high_quality",
+      "duration": 5,
+      "aspect_ratio": "9:16",
+      "cfg_scale": 0.75
+    },
+    "payload": {
+      "prompt": "Masterpiece 3D realistic game cinematic style, UE5 engine render, 8k resolution, ray tracing, dark moody atmospheric lighting. Inside a claustrophobic modern office elevator at midnight. A fatigued young man in a wrinkled white shirt stands alone, visible sweat on skin, flickering fluorescent ceiling light casting eerie moving shadows. Volumetric fog, dark psychological horror movie color grading, cinematic depth of field.",
+      "negative_prompt": "2D anime, cartoon, comic, drawing, sketch, low quality, blurry, text, watermark, signature, deformed face, bad anatomy, worst quality, smooth texture, cheerful lighting, real live-action human",
+      "camera_control": {
+        "horizontal": 0,
+        "vertical": 0,
+        "zoom": 0.2,
+        "tilt": 0,
+        "pan": 0,
+        "roll": 0
+      }
+    }
+  },
+  {
+    "scene_id": 2,
+    "api_endpoint": "v1/videos/text2video",
+    "config": {
+      "model_version": "kling-v3.0",
+      "mode": "high_quality",
+      "duration": 5,
+      "aspect_ratio": "9:16",
+      "cfg_scale": 0.70
+    },
+    "payload": {
+      "prompt": "Extreme macro close-up shot of an elevator's red LED digital indicator screen flashing erratically in the dark. The pixelated numbers jump violently and lock onto an impossible number '14'. Electric sparks fly from the overhead metallic panel, high-speed camera shake simulating violent mechanical failure, 3D realistic video game engine render, chromatic aberration, cinematic horror texture.",
+      "negative_prompt": "clean screen, smooth lighting, text watermark, lowres, 2d style, flat colors",
+      "camera_control": {
+        "horizontal": 0,
+        "vertical": 0,
+        "zoom": 0.4,
+        "tilt": 5,
+        "pan": 0,
+        "roll": 2
+      }
+    }
+  },
+  {
+    "scene_id": 3,
+    "api_endpoint": "v1/videos/text2video",
+    "config": {
+      "model_version": "kling-v3.0",
+      "mode": "high_quality",
+      "duration": 5,
+      "aspect_ratio": "9:16",
+      "cfg_scale": 0.80
+    },
+    "payload": {
+      "prompt": "The heavy, scratched metallic elevator doors slowly slide open with friction, revealing an endless, pitch-black abyss hallway. Thick, dense volumetric fog and mist slowly roll from the absolute darkness into the illuminated elevator car floor. Extreme high-contrast chiaroscuro lighting, psychological horror ambiance, unreal engine 5 render, 8k resolution.",
+      "negative_prompt": "bright lights, visible furniture, windows, 2d animation, watercolor",
+      "camera_control": {
+        "horizontal": 0,
+        "vertical": 0,
+        "zoom": -0.3,
+        "tilt": 0,
+        "pan": 0,
+        "roll": 0
+      }
+    }
+  },
+  {
+    "scene_id": 4,
+    "api_endpoint": "v1/videos/image2video",
+    "config": {
+      "model_version": "kling-v3.0",
+      "mode": "high_quality",
+      "duration": 5,
+      "aspect_ratio": "9:16",
+      "cfg_scale": 0.70
+    },
+    "payload": {
+      "image_url": "path_to_your_man_scared_image.jpg",
+      "prompt": "The young man is sweating profusely, his hyper-realistic face contorted in absolute panic and terror, eyes wide open staring at the door. He is frantically and rapidly smashing the elevator 'CLOSE' button with a trembling, pale finger. Pulsing red emergency strobe lights flash violently, casting moving demonic shadows on the steel wall, keeping strict character face consistency, high dynamic motion blur.",
+      "negative_prompt": "calm expression, smiling, extra fingers, deformed hands, slow motion, bright room",
+      "camera_control": {
+        "horizontal": 0,
+        "vertical": 0,
+        "zoom": 0.3,
+        "tilt": -3,
+        "pan": 0,
+        "roll": 0
+      }
+    }
+  },
+  {
+    "scene_id": 5,
+    "api_endpoint": "v1/videos/text2video",
+    "config": {
+      "model_version": "kling-v3.0",
+      "mode": "high_quality",
+      "duration": 5,
+      "aspect_ratio": "9:16",
+      "cfg_scale": 0.75
+    },
+    "payload": {
+      "prompt": "Cinematic low-angle shot. From the pure, dense black darkness outside the open elevator, a grotesque, unnaturally elongated and distorted human shadow slowly creeps and stretches across the brightly lit elevator floor. 3D game cinematic, shadow play, chilling psychological horror atmosphere, volumetric light beams slicing through the fog.",
+      "negative_prompt": "normal human shadow, funny, bright daylight, low resolution",
+      "camera_control": {
+        "horizontal": 0,
+        "vertical": -5,
+        "zoom": 0,
+        "tilt": 5,
+        "pan": 0,
+        "roll": 0
+      }
+    }
+  },
+  {
+    "scene_id": 6,
+    "api_endpoint": "v1/videos/text2video",
+    "config": {
+      "model_version": "kling-v3.0",
+      "mode": "high_quality",
+      "duration": 5,
+      "aspect_ratio": "9:16",
+      "cfg_scale": 0.70
+    },
+    "payload": {
+      "prompt": "An extreme high-speed jump-scare close-up. A pale, decayed, ghastly female hand with sharp, broken, bloody fingernails violently slams and grabs the edge of the closing elevator metal door from the deep void. Metallic friction sparks fly everywhere, intense motion blur, visceral skin textures, 3D horror game style render, sudden shock composition.",
+      "negative_prompt": "beautiful hand, clean nails, slow movement, cartoon, drawing",
+      "camera_control": {
+        "horizontal": 0,
+        "vertical": 0,
+        "zoom": 0.5,
+        "tilt": 0,
+        "pan": 0,
+        "roll": -5
+      }
+    }
+  },
+  {
+    "scene_id": 7,
+    "api_endpoint": "v1/videos/image2video",
+    "config": {
+      "model_version": "kling-v3.0",
+      "mode": "high_quality",
+      "duration": 5,
+      "aspect_ratio": "9:16",
+      "cfg_scale": 0.75
+    },
+    "payload": {
+      "image_url": "path_to_your_man_collapsed_image.jpg",
+      "prompt": "The character slides down the reflective metallic elevator wall, collapsing onto the floor in utter exhaustion. His chest is heaving violently as he gasps for air, heavy sweat dripping from his chin. The elevator emergency lighting slowly stabilizes back to a dim, sickly yellow hue, quiet post-horror tension, hyper-realistic skin pores and cloth wrinkles.",
+      "negative_prompt": "standing, energetic, happy face, 2d graphics, blurry background",
+      "camera_control": {
+        "horizontal": 0,
+        "vertical": 5,
+        "zoom": -0.2,
+        "tilt": -5,
+        "pan": 0,
+        "roll": 0
+      }
+    }
+  },
+  {
+    "scene_id": 8,
+    "api_endpoint": "v1/videos/text2video",
+    "config": {
+      "model_version": "kling-v3.0",
+      "mode": "high_quality",
+      "duration": 5,
+      "aspect_ratio": "9:16",
+      "cfg_scale": 0.80
+    },
+    "payload": {
+      "prompt": "Symmetrical cinematic shot. The man sits on the floor staring at his own reflection on the mirror-like stainless-steel elevator wall. While the real man is weeping in terror, his reflection inside the mirror independently stands up on its own, its face stretching into a sinister, demonic, ear-to-ear grin, breaking physical reality, pure psychological horror.",
+      "negative_prompt": "normal reflection, reflection matching perfectly, comedy, low contrast",
+      "camera_control": {
+        "horizontal": 0,
+        "vertical": 0,
+        "zoom": 0.1,
+        "tilt": 0,
+        "pan": 0,
+        "roll": 0
+      }
+    }
+  },
+  {
+    "scene_id": 9,
+    "api_endpoint": "v1/videos/text2video",
+    "config": {
+      "model_version": "kling-v3.0",
+      "mode": "high_quality",
+      "duration": 5,
+      "aspect_ratio": "9:16",
+      "cfg_scale": 0.75
+    },
+    "payload": {
+      "prompt": "The terrifying demonic reflection inside the stainless-steel wall violently breaks through the mirror boundary, its dark distorted arms extending outward to aggressively choke the real man's neck from behind. The overhead elevator light bulbs explode into flying glass shards, darkness consumes the screen instantly, chaotic camera shake, catastrophic ending.",
+      "negative_prompt": "gentle movement, safe environment, cartoonish effects, bright ending",
+      "camera_control": {
+        "horizontal": 2,
+        "vertical": 2,
+        "zoom": 0.4,
+        "tilt": 10,
+        "pan": 5,
+        "roll": 5
+      }
+    }
+  }
+]
