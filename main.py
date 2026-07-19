@@ -6,7 +6,7 @@ import requests
 # ==========================================================
 # 👑 哥，在这里填入你在可灵AI开放平台（Kling AI）申请的 API Key
 # ==========================================================
-API_KEY = "你的可灵_API_KEY_填在这里"
+API_KEY = "api-key-kling-jy6PXylb2lIfgocbMc1CnQ6nF3ldVdOkdFc0bvfGV_g"
 BASE_URL = "https://api.klingai.com"  # 可灵官方API基地址
 
 headers = {
